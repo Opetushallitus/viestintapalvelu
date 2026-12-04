@@ -988,93 +988,19 @@
 
     <distributionManagement>
         <repository>
-            <id>oph-sade-artifactory</id>
-            <name>oph-sade-artifactory-releases</name>
-            <url>https://artifactory.opintopolku.fi/artifactory/oph-sade-release-local</url>
+            <id>github</id>
+            <name>GitHub Packages</name>
+            <url>https://maven.pkg.github.com/Opetushallitus/viestintapalvelu</url>
         </repository>
-        <snapshotRepository>
-            <id>oph-sade-artifactory</id>
-            <name>oph-sade-artifactory-snapshots</name>
-            <url>https://artifactory.opintopolku.fi/artifactory/oph-sade-snapshot-local</url>
-        </snapshotRepository>
     </distributionManagement>
 
     <repositories>
         <repository>
-            <id>oph-sade-artifactory-snapshots</id>
-            <url>https://artifactory.opintopolku.fi/artifactory/oph-sade-snapshot-local</url>
-            <releases>
-                <enabled>false</enabled>
-            </releases>
+            <id>github</id>
+            <url>https://maven.pkg.github.com/opetushallitus/*</url>
             <snapshots>
                 <enabled>true</enabled>
             </snapshots>
-        </repository>
-        <repository>
-            <id>oph-sade-artifactory-releases</id>
-            <url>https://artifactory.opintopolku.fi/artifactory/oph-sade-release-local</url>
-        </repository>
-        <repository>
-            <id>vaadin-addons</id>
-            <name>Vaadin addons</name>
-            <url>https://artifactory.opintopolku.fi/artifactory/vaadin-addons</url>
-        </repository>
-        <repository>
-            <id>com.springsource.repository.bundles.release</id>
-            <name>SpringSource Enterprise Bundle Repository - SpringSource Bundle Releases</name>
-            <url>https://artifactory.opintopolku.fi/artifactory/springsource-ebr/</url>
-        </repository>
-        <repository>
-            <id>com.springsource.repository.bundles.external</id>
-            <name>SpringSource Enterprise Bundle Repository - External Bundle Releases</name>
-            <url>https://artifactory.opintopolku.fi/artifactory/spring-ebr/</url>
-        </repository>
-        <repository>
-            <releases>
-                <enabled>false</enabled>
-            </releases>
-            <snapshots>
-                <enabled>true</enabled>
-            </snapshots>
-            <id>com.springsource.repository.maven.snapshot</id>
-            <name>SpringSource Enterprise Bundle Maven Repository - SpringSource Snapshot Releases</name>
-            <url>https://artifactory.opintopolku.fi/artifactory/com.springsource.repository.maven.snapshot/</url>
-        </repository>
-        <repository>
-            <releases>
-                <enabled>true</enabled>
-            </releases>
-            <snapshots>
-                <enabled>false</enabled>
-            </snapshots>
-            <id>com.springsource.repository.maven.milestone</id>
-            <name>Spring Framework Maven Milestone Releases (Maven Central Format)</name>
-            <url>https://artifactory.opintopolku.fi/artifactory/com.springsource.repository.maven.milestone/</url>
-        </repository>
-        <repository>
-            <id>atomikos</id>
-            <name>Atomikos repository</name>
-            <url>https://artifactory.opintopolku.fi/artifactory/atomikos/</url>
-        </repository>
-        <repository>
-            <id>shibboleth</id>
-            <name>Shibboleth</name>
-            <url>https://artifactory.opintopolku.fi/artifactory/shibboleth/</url>
-        </repository>
-        <repository>
-            <id>libs-3rd-party</id>
-            <name>libs-3rd-party</name>
-            <url>https://artifactory.opintopolku.fi/artifactory/libs-3rd-party</url>
-        </repository>
-        <repository>
-            <id>bedatadriven</id>
-            <name>bedatadriven</name>
-            <url>https://artifactory.opintopolku.fi/artifactory/bedatadriven/</url>
-        </repository>
-        <repository>
-            <id>cpdetector</id>
-            <name>cpdetector</name>
-            <url>https://artifactory.opintopolku.fi/artifactory/cpdetector</url>
         </repository>
     </repositories>
 
