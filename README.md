@@ -17,7 +17,9 @@ Tulevaisuudessa viestintäpalvelu tarjoaa ajastus- ja ilmoituspalvelun, minkä a
 
 ### Ajaminen
 
-mvn clean install
+OPH:n omat riippuvuudet haetaan GitHub Packagesista, joten tarvitset GitHub-tokenin, jolla on `read:packages`-oikeus:
+
+    GITHUB_TOKEN=<token> mvn --settings settings.xml clean install
 
 ### Teknologiat
 
